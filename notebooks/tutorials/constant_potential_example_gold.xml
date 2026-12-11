@@ -8,6 +8,6 @@
         </Residue>
     </Residues>
     <NonbondedForce coulomb14scale="0.8333333333333334" lj14scale="0.5">
-        <Atom type="Au" charge="0" sigma="0.2951" epsilon="22.13336" />
+        <Atom type="Au" charge="0" sigma="0.2629" epsilon="22.13336" />
     </NonbondedForce>
 </ForceField>
