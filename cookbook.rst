@@ -47,6 +47,7 @@ Analysis and System Inspection
     :maxdepth: 1
 
     notebooks/cookbook/Analyzing Energy Contributions
+    notebooks/cookbook/Comparing Bond Forces at Fixed Positions
     notebooks/cookbook/Computing Interaction Energies
     notebooks/cookbook/Querying and Modifying Charges and Other Parameters
     notebooks/cookbook/report_minimization.ipynb
